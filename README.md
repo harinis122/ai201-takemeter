@@ -34,3 +34,21 @@ Classify comments about TV shows into the kind of “take” they are
 
 
 Description: I chose r/television because it is a community where people share many different kinds of comments about shows, including opinions, reactions, and short casual comments. My labels are reasoned_opinion, for comments that express an opinion and explain why; reaction, for comments that mainly express an emotional response; and simple, for comments that are short, vague, or not very useful. These distinctions matter because people in TV discussions often value comments differently depending on whether they add reasoning, express a quick feeling, or contribute very little to the conversation (no opinion or reaction). A comment expressing an opinion would probably be more valuable when someone is looking for what shows to watch, versus a reaction would be useful for people looking for people who have the same take as them on a show.
+
+
+🎯 Baseline accuracy: 0.700  (evaluated on 30/30 parseable responses)
+
+Per-class metrics (baseline):
+                  precision    recall  f1-score   support
+
+reasoned_opinion       0.67      1.00      0.80        10
+        reaction       0.83      0.45      0.59        11
+          simple       0.67      0.67      0.67         9
+
+        accuracy                           0.70        30
+       macro avg       0.72      0.71      0.68        30
+    weighted avg       0.73      0.70      0.68        30
+
+Baseline analysis: 
+The baseline score for reasoned_opinion is great and for simple it is pretty good (close to 0.70) but it is quite low for reaction. This is definitely surprising since I included more reaction label comments in the dataset than reasoned_opinion or simple.
+![alt text](image.png)
